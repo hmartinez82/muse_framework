@@ -121,6 +121,7 @@ option(MUSE_USE_SYSTEM_OPUSENC "Try use system libopusenc" OFF)
 option(MUSE_USE_SYSTEM_PUGIXML "Try use system pugixml" OFF)
 option(MUSE_USE_SYSTEM_LAME "Try use system lame" OFF)
 option(MUSE_USE_SYSTEM_UTF8CPP "Try use system utf8cpp" OFF)
+option(MUSE_USE_VCPKG_DEPS "Use vcpkg packages instead of prebuilt Windows dependency bundle" OFF)
 
 # === Tests ===
 option(MUSE_ENABLE_UNIT_TESTS "Build framework unit tests" ON)
